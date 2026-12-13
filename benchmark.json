@@ -1,0 +1,10 @@
+{
+  "records_seeded": 10000,
+  "inner_join_rows": 10000,
+  "left_outer_join_rows": 10000,
+  "right_outer_join_equivalent_rows": 10000,
+  "build_query_export_seconds": 0.193176,
+  "join_query_seconds": 0.068749,
+  "records_per_second": 51766.18,
+  "database_engine": "SQLite"
+}
